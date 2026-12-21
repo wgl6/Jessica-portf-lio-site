@@ -14,9 +14,12 @@
   <body>
     <main class="page-shell">
       <section class="profile-card catalog-card" aria-labelledby="page-title">
-        <a class="back-link" href="index.html" aria-label="Voltar para a página inicial">
+        <a class="back-link" href="./" aria-label="Voltar para a página inicial">
           <span aria-hidden="true">←</span> Voltar para página inicial
         </a>
+        <script>
+          if (location.protocol === 'file:') document.querySelector('.back-link').href = 'index.html';
+        </script>
 
         <h1 id="page-title">Meus Produtos</h1>
         <p class="tagline">Conheça meus produtos recomendados</p>

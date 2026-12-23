@@ -217,8 +217,8 @@ footer {
   transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
 }
 
-a.product-card:hover,
-a.product-card:focus-visible {
+.product-card:hover,
+.product-card:focus-visible {
   transform: translateY(-2px);
   border-color: rgba(232, 135, 156, 0.35);
   box-shadow: 0 10px 24px rgba(133, 72, 62, 0.12);
@@ -250,33 +250,6 @@ a.product-card:focus-visible {
   color: #c8b6b1;
   font-size: 1.5rem;
   line-height: 1;
-}
-
-.product-card--offer .product-copy { grid-column: 2 / -1; }
-
-.product-details {
-  justify-self: start;
-  color: var(--ink);
-  font-size: 0.8rem;
-  line-height: 1.4;
-}
-
-.product-offer { grid-column: 1 / -1; }
-
-.product-offer .link-button {
-  border-color: var(--line);
-  color: var(--ink);
-  text-align: center;
-}
-
-.product-offer .link-button:focus-visible { outline: 2px solid var(--ink); }
-
-.product-offer p {
-  margin: 8px 0 2px;
-  color: var(--muted);
-  font-size: 0.78rem;
-  line-height: 1.45;
-  text-align: center;
 }
 
 @media (max-width: 520px) {
